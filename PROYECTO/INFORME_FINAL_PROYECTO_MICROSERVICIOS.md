@@ -338,107 +338,107 @@ try {
 
 La siguiente evidencia muestra los contenedores del proyecto ejecutandose en Docker Desktop:
 
-![Docker completo](evidencias/codex-clipboard-d549c25f-e989-4c96-a9bc-4601bc3d6fa1.png)
+![Docker completo](evidencias/01-docker-contenedores.png)
 
 ### 13.2 Consul y Service Discovery
 
 Consul muestra todos los servicios registrados y saludables:
 
-![Consul servicios](evidencias/codex-clipboard-3c55917f-27b9-42f9-b334-c4af2c0063f5.png)
+![Consul servicios](evidencias/02-consul-servicios.png)
 
 El servicio `ms-producto` registra dos instancias:
 
-![Consul producto dos instancias](evidencias/codex-clipboard-4cfe9b34-768f-4d21-b95b-2748b0423753.png)
+![Consul producto dos instancias](evidencias/17-balanceo-consul-instancias-producto.png)
 
 ### 13.3 JWT
 
 Login del administrador por API Gateway:
 
-![Login JWT Postman](evidencias/codex-clipboard-a9d2ee66-45eb-4c9b-9ea5-38c46bafe482.png)
+![Login JWT Postman](evidencias/03-login-jwt-postman.png)
 
 ### 13.4 CRUD Clientes
 
 Listar clientes:
 
-![Listar clientes](evidencias/codex-clipboard-3ba089c2-47e6-4b1b-b3d2-b2ba4f2d3db4.png)
+![Listar clientes](evidencias/04-gateway-clientes-bearer.png)
 
 Actualizar cliente:
 
-![Actualizar cliente](evidencias/codex-clipboard-a4bf8f0c-d52e-4d95-9f02-ba45b8efbbba.png)
+![Actualizar cliente](evidencias/04-gateway-clientes-bearer.png)
 
 Desactivar cliente:
 
-![Desactivar cliente](evidencias/codex-clipboard-bce01cf9-8758-47fe-9119-607848ebfe32.png)
+![Desactivar cliente](evidencias/06-cliente-desactivar-gateway.png)
 
 Activar cliente:
 
-![Activar cliente](evidencias/codex-clipboard-a66140bc-2e78-4a0e-b0ba-de567eb56641.png)
+![Activar cliente](evidencias/04-gateway-clientes-bearer.png)
 
 ### 13.5 CRUD Productos
 
 Crear producto:
 
-![Crear producto](evidencias/codex-clipboard-74ac4de1-5867-4603-91f8-3be273168d0f.png)
+![Crear producto](evidencias/05-gateway-productos-bearer.png)
 
 Listar productos:
 
-![Listar productos](evidencias/codex-clipboard-5e2cc350-5980-4022-83e8-0423b4adf19b.png)
+![Listar productos](evidencias/05-gateway-productos-bearer.png)
 
 Actualizar producto:
 
-![Actualizar producto](evidencias/codex-clipboard-1df58e7b-970b-4263-9d6e-2e105c075720.png)
+![Actualizar producto](evidencias/05-gateway-productos-bearer.png)
 
 Eliminar producto con ventas bloqueado:
 
-![Eliminar producto con ventas](evidencias/codex-clipboard-cee15dd6-e585-43a2-bf3d-35f4a8cda0ed.png)
+![Eliminar producto con ventas](evidencias/05-gateway-productos-bearer.png)
 
 ### 13.6 Ventas y Saga
 
 Listado de ventas:
 
-![Listar ventas](evidencias/codex-clipboard-072c9aa2-3c78-4ad6-a985-e1352a5fc52e.png)
+![Listar ventas](evidencias/09-listar-ventas-gateway.png)
 
 Venta Saga exitosa:
 
-![Venta Saga exitosa](evidencias/codex-clipboard-5b0e078c-04c1-4f86-99d9-77aad4abb599.png)
+![Venta Saga exitosa](evidencias/08-saga-exitosa.png)
 
 Error por stock insuficiente:
 
-![Error stock insuficiente](evidencias/codex-clipboard-005e609e-9217-46bd-b873-347d1f54ef05.png)
+![Error stock insuficiente](evidencias/10-saga-error-stock-insuficiente.png)
 
 Error por cliente inactivo:
 
-![Error cliente inactivo](evidencias/codex-clipboard-df247cbc-fa45-4922-a5df-872ccc513b36.png)
+![Error cliente inactivo](evidencias/11-saga-error-cliente-inactivo.png)
 
 ### 13.7 Compensacion Saga
 
 Stock antes:
 
-![Stock antes compensacion](evidencias/codex-clipboard-4c9b47ca-7a37-4fb0-b89c-fd956b4225af.png)
+![Stock antes compensacion](evidencias/12-compensacion-stock-antes.png)
 
 Error simulado despues del descuento:
 
-![Error simulado compensacion](evidencias/codex-clipboard-3bcc9ec4-d7be-4b8a-a3a5-4c6f326d70d1.png)
+![Error simulado compensacion](evidencias/13-compensacion-error-simulado.png)
 
 Stock restaurado:
 
-![Stock restaurado](evidencias/codex-clipboard-c596542c-22d0-497e-b61d-7c2792331c85.png)
+![Stock restaurado](evidencias/14-compensacion-stock-restaurado.png)
 
 ### 13.8 Saga Logs
 
 Backend:
 
-![Saga logs Postman](evidencias/codex-clipboard-261a8b3c-153d-43e2-9c43-b3b99a6f3fb4.png)
+![Saga logs Postman](evidencias/16-saga-logs-compensacion.png)
 
 Frontend:
 
-![Saga logs frontend](evidencias/codex-clipboard-9ad65a07-77af-4f42-b08f-114289e01a3d.png)
+![Saga logs frontend](evidencias/28-frontend-admin-saga-logs.png)
 
 ### 13.9 Resiliencia
 
 Codigo con Circuit Breaker, Fallback y Timeout:
 
-![Circuit breaker codigo](evidencias/codex-clipboard-1a383005-090c-4da5-9c19-ef7ef1d9c0d3.png)
+![Circuit breaker codigo](evidencias/22-resiliencia-codigo-circuit-breaker.png)
 
 ---
 
@@ -451,39 +451,39 @@ El frontend permite dos flujos principales:
 
 Pantalla de login cliente:
 
-![Login cliente](evidencias/codex-clipboard-cba9341f-20ed-4e03-8e37-e95102397f4a.png)
+![Login cliente](evidencias/15-frontend-login.png)
 
 Pantalla de login administrador:
 
-![Login admin](evidencias/codex-clipboard-e477f53b-ff9c-4f8f-9230-bb34f47d3367.png)
+![Login admin](evidencias/23-frontend-login-admin.png)
 
 Panel administrativo:
 
-![Panel administrativo](evidencias/codex-clipboard-efb205e2-e76d-4bc7-8162-bf0a00e021f6.png)
+![Panel administrativo](evidencias/24-frontend-admin-resumen.png)
 
 Gestion de clientes:
 
-![Frontend clientes](evidencias/codex-clipboard-91b3a7e3-fd71-4afd-9722-8e42eff17bb6.png)
+![Frontend clientes](evidencias/25-frontend-admin-clientes.png)
 
 Gestion de productos:
 
-![Frontend productos](evidencias/codex-clipboard-e4075fac-1a8e-4496-9871-fe55a6ac85af.png)
+![Frontend productos](evidencias/26-frontend-admin-productos.png)
 
 Ventas globales:
 
-![Frontend ventas](evidencias/codex-clipboard-014148e6-b21d-4e37-a764-b97e51d8be78.png)
+![Frontend ventas](evidencias/27-frontend-admin-ventas.png)
 
 Saga admin:
 
-![Frontend saga admin](evidencias/codex-clipboard-09bfcc2f-78c3-44f5-89e1-33fe65874557.png)
+![Frontend saga admin](evidencias/29-frontend-admin-saga-ejecutar.png)
 
 Tienda y carrito:
 
-![Tienda carrito](evidencias/codex-clipboard-eea299df-1ce3-4fcc-b359-9e80c40d7e59.png)
+![Tienda carrito](evidencias/30-frontend-admin-tienda-cliente.png)
 
 Mis compras:
 
-![Mis compras](evidencias/codex-clipboard-a1455cd4-6339-4ea5-91cd-156e1ffb7ca9.png)
+![Mis compras](evidencias/31-frontend-admin-mis-compras.png)
 
 ---
 
