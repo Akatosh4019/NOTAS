@@ -3,6 +3,7 @@
 ## Sistema de ventas con microservicios, Quarkus, API Gateway, Consul y Saga Pattern
 
 **Autor:** Samuel Valencia, Ismael Logacho, Jade Ruby, Luciana Gutierrez, Henry Ticoona.
+
 **Repositorio Backend:** FINAL-BACK-END  
 **Repositorio Frontend:** FINAL-FRONT-END  
 **Tecnologias principales:** Quarkus, Docker, Consul, REST Client, JWT, MySQL/Oracle/PostgreSQL, Angular  
